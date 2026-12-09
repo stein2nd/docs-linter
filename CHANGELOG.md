@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+## [1.0.39] - 2026-12-09
+
+* 依存関係を更新 — `textlint` ^16.1.4、`textlint-rule-preset-swift-docs-ja` ^1.0.21、dev `vite` ^8.4.2
+* README のバッジを更新 — Vite v8.4、Rolldown v1.4
+* 運用: stale な Dependabot PR #52 (`setup-node` v4→v7) を close — v7統一は [Issue #61](https://github.com/stein2nd/docs-linter/issues/61) で追跡 (OIDC / `init` テンプレート)
+
 ## [1.0.38] - 2026-11-26
 
 * `init` テンプレート、examples、ドキュメントの GHA `runs-on` を `ubuntu-24.04` に統一 (`ubuntu-latest` の移行アノテーション回避)
@@ -27,7 +33,7 @@
 * Vite v8 (Rolldown) に合わせ、直接の `rollup` devDependency と `overrides` を削除
 * `tsconfig.build.json` に `rootDir` / `outDir` / `include` を明示 (TypeScript v7の出力レイアウト警告回避)
 * README のバッジを Rollup から Rolldown に更新
-* `no-dead-link` で `https://www.gnu.org` を `ignore`（到達不能・タイムアウト時の誤検出回避。GPL バッジ用の安定 URL）
+* `no-dead-link` で `https://www.gnu.org` を `ignore` (到達不能・タイムアウト時の誤検出回避。GPL バッジ用の安定 URL)
 
 ## [1.0.34] - 2026-11-20
 
