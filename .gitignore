@@ -19,6 +19,12 @@ logs/
 !.vscode/settings.json
 !.vscode/textlint.settings.jsonc.example
 
+# Cursor (共有するルールとコマンド allowlist のみ追跡)
+.cursor/*
+!.cursor/allowlist.json
+!.cursor/rules/
+!.cursor/rules/**
+
 .idea/
 *.swp
 docs-linter.code-workspace
