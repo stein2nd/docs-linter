@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.0.40] - 2026-12-16
+
+* 依存関係を更新 — `textlint-rule-preset-swift-docs-ja` ^1.0.22、dev `@types/node` ^26.6.12、`vite` ^8.4.4
+
 ## [1.0.39] - 2026-12-09
 
 * 依存関係を更新 — `textlint` ^16.1.4、`textlint-rule-preset-swift-docs-ja` ^1.0.21、dev `vite` ^8.4.2
