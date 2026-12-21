@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+## [1.0.41] - 2026-12-21
+
+* Cursor — `.gitignore` で `allowlist.json` と `rules/**` のみ追跡、`rules/japanese-locale.mdc` を追加
+* 本リポジトリ `.textlintrc.json` — JTF `4.2.7.コロン` を無効化 (preset base/swift と同様、PRH 等との衝突回避)
+* 依存関係を更新 — `textlint-rule-preset-swift-docs-ja` ^1.0.24、dev `typescript` ^7.1.2
+
 ## [1.0.40] - 2026-12-16
 
 * 依存関係を更新 — `textlint-rule-preset-swift-docs-ja` ^1.0.22、dev `@types/node` ^26.6.12、`vite` ^8.4.4
@@ -12,7 +18,7 @@
 
 * 依存関係を更新 — `textlint` ^16.1.4、`textlint-rule-preset-swift-docs-ja` ^1.0.21、dev `vite` ^8.4.2
 * README のバッジを更新 — Vite v8.4、Rolldown v1.4
-* 運用: stale な Dependabot PR #52 (`setup-node` v4→v7) を close — v7統一は [Issue #61](https://github.com/stein2nd/docs-linter/issues/61) で追跡 (OIDC / `init` テンプレート)
+* 運用 - stale な Dependabot PR #52 (`setup-node` v4→v7) を close — v7統一は [Issue #61](https://github.com/stein2nd/docs-linter/issues/61) で追跡 (OIDC / `init` テンプレート)
 
 ## [1.0.38] - 2026-11-26
 
