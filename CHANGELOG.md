@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.0.44] - 2026-12-31
+
+* 依存関係を更新 — `textlint-rule-preset-swift-docs-ja` ^1.0.26
+
 ## [1.0.43] - 2026-12-31
 
 * LICENSE の GPL テンプレートを置き換え、著作権 (C) `2025 Koutarou ISHIKAWA` とプログラム名を明記
