@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.0.43] - 2026-12-31
+
+* LICENSE の GPL テンプレートを置き換え、著作権 (C) `2025 Koutarou ISHIKAWA` とプログラム名を明記
+
 ## [1.0.42] - 2026-12-31
 
 * `version:check:lock` / `version:sync:lock` — `package.json` ↔ `package-lock.json` ルートバージョンの同期 ([scripts/sync-package-lock-version.mjs](scripts/sync-package-lock-version.mjs))
