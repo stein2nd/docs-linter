@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+## [1.0.42] - 2026-12-31
+
+* `version:check:lock` / `version:sync:lock` — `package.json` ↔ `package-lock.json` ルートバージョンの同期 ([scripts/sync-package-lock-version.mjs](scripts/sync-package-lock-version.mjs))
+* 依存関係を更新 — `textlint` ^16.2.6、`textlint-rule-preset-jtf-style` ^3.1.1、`textlint-rule-preset-swift-docs-ja` ^1.0.25、dev `vite` ^8.4.6
+* README のバッジを更新 — textlint v16.2
+
 ## [1.0.41] - 2026-12-21
 
 * Cursor — `.gitignore` で `allowlist.json` と `rules/**` のみ追跡、`rules/japanese-locale.mdc` を追加

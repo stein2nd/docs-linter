@@ -1,7 +1,7 @@
 # 📘 S2J Docs Linter — *Multiple Preset Textlint Integration*
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/)
-[![textlint](https://img.shields.io/badge/textlint-16.1-blue.svg)](https://textlint.org/)
+[![textlint](https://img.shields.io/badge/textlint-16.2-blue.svg)](https://textlint.org/)
 [![Vite](https://img.shields.io/badge/vite-8.4-blue.svg)](https://vite.dev)
 [![Rolldown](https://img.shields.io/badge/rolldown-1.4-blue.svg)](https://rolldown.rs/)
 [![WordPress](https://img.shields.io/badge/WordPress-6.3+-blue.svg)](https://wordpress.org/)
